@@ -13,7 +13,7 @@ from googleapiclient.http import MediaFileUpload
 SCOPES = ['https://www.googleapis.com/auth/youtube.upload']
 CREDENTIALS_FILE = 'client_secret.json'
 TOKEN_FILE = 'token.pickle'
-CATEGORY_ID = '22'  # People & Blogs
+CATEGORY_ID = '22'  
 
 metadata_file_path = ''
 progress_var = None
