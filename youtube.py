@@ -19,7 +19,7 @@ metadata_file_path = ''
 progress_var = None
 progress_bar = None
 log_text = None
-
+// Code
 
 def authenticate_youtube():
     creds = None
