@@ -9,7 +9,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-# --- SETTINGS ---
+
 SCOPES = ['https://www.googleapis.com/auth/youtube.upload']
 CREDENTIALS_FILE = 'client_secret.json'
 TOKEN_FILE = 'token.pickle'
